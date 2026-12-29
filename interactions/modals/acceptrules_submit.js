@@ -1,5 +1,5 @@
 const { MessageFlags } = require("discord.js");
-const config_data = require('../../data/config.json');
+// const config_data = require('../../data/config.json');
 // const { searchMinecraftPlayer } = require("../../utils/minecrafts/searchUser");
 
 module.exports = {
@@ -50,13 +50,13 @@ module.exports = {
 
             await member.setNickname(nickName);
 
-            const createVc = await interaction.guild.channels.create({
+            /*const createVc = await interaction.guild.channels.create({
                 name: `🔊│${nickName}の部屋`,
                 type: 2,
                 parent: interaction.guild.channels.cache.get(config_data.CreateVCCategoryId)
             });
 
-            await createVc.lockPermissions();
+            await createVc.lockPermissions();*/
 
             await interaction.reply({
                 content: "認証されました。\nご協力ありがとうございます。",
